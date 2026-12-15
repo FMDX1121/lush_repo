@@ -1,0 +1,29 @@
+{
+  "id": "plugin_repo",
+  "name": "插件仓库",
+  "version": "1.1.0",
+  "api_version": 1,
+  "author": "FMDX",
+  "icon": "icon.png",
+  "description": "从官方和社区索引浏览、安装插件",
+  "entry": "main.py",
+  "plugin_class": "PluginRepoPlugin",
+  "priority": 50,
+  "protected": true,
+  "permissions": [
+    "http.client",
+    "http.route",
+    "frontend.inject"
+  ],
+  "admin_ext": {
+    "tabs": [
+      {
+        "id": "repo",
+        "label": "插件仓库",
+        "priority": 50,
+        "js": "admin/repo.js",
+        "css": "admin/repo.css"
+      }
+    ]
+  }
+}
